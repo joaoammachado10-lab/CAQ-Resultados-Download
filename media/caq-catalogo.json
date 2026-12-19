@@ -1,0 +1,58 @@
+{
+  "produtos": [
+    {
+      "nome": "Equipamento principal 2026/27",
+      "preco": "Preço sob consulta",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/principal-f9d9f73e6693.jpg",
+      "disponibilidade": "Preto · consultar tamanhos e disponibilidade"
+    },
+    {
+      "nome": "Equipamento alternativo 2026/27",
+      "preco": "Preço sob consulta",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/alternativo-a6b5b717e28c.jpg",
+      "disponibilidade": "Branco · consultar tamanhos e disponibilidade"
+    },
+    {
+      "nome": "Camisola de aquecimento 2026/27",
+      "preco": "Preço sob consulta",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/aquecimento-b0c8addf6c14.jpg",
+      "disponibilidade": "Consultar tamanhos e disponibilidade"
+    },
+    {
+      "nome": "Sweat com capuz",
+      "preco": "30 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/sweat-4e765a3d15da.webp",
+      "disponibilidade": "Branca e preta · confirmar preço e disponibilidade"
+    },
+    {
+      "nome": "Mochila CAQ",
+      "preco": "25 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/mochila-d341c21d5755.webp",
+      "disponibilidade": "Confirmar preço e disponibilidade"
+    },
+    {
+      "nome": "Calças de fato de treino",
+      "preco": "20 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/calcas-treino-9a0ca86ea89b.webp",
+      "disponibilidade": "Confirmar preço e disponibilidade"
+    },
+    {
+      "nome": "Cachecol CAQ",
+      "preco": "12,50 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/cachecol-quispo-d30aeded68a7.webp",
+      "disponibilidade": "Confirmar preço e disponibilidade"
+    },
+    {
+      "nome": "Quispo CAQ",
+      "preco": "50 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/cachecol-quispo-d30aeded68a7.webp",
+      "disponibilidade": "Confirmar preço e disponibilidade"
+    },
+    {
+      "nome": "Meias CAQ",
+      "preco": "5 €",
+      "imagem": "https://raw.githubusercontent.com/joaoammachado10-lab/CAQ-Resultados-Download/main/media/loja/meias-4106216d919d.webp",
+      "disponibilidade": "Confirmar preço e disponibilidade"
+    }
+  ]
+}
